@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: SlopCB
+## Notes: Cast bars for you, your target, your focus, your party and nameplates.
+## Author: Riece
+## Version: 0.1.0
+## SavedVariables: SlopCBDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\LibSharedMedia-3.0\lib.xml
+Libs\AceGUI-3.0\AceGUI-3.0.xml
+Libs\AceConfig-3.0\AceConfig-3.0.xml
+SlopCB.lua
+Texts.lua
+Bar.lua
+Plates.lua
+Share.lua
+Options.lua
