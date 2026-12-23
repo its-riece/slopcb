@@ -1,4 +1,4 @@
-SlopCB is licensed under the WTFPL, below, except for five parts that keep
+SlopCB is licensed under the WTFPL, below, except for six parts that keep
 their own licences:
 
 - SlopCB/Libs/LibStub/: public domain, see its header.
@@ -11,6 +11,8 @@ their own licences:
 - SlopCB/Media/FiraSansCondensed-Medium.ttf and
   SlopCB/Media/FiraSansCondensed-Regular.ttf: Fira Sans Condensed, under the
   SIL Open Font License 1.1, see SlopCB/Media/Fira-LICENSE.txt.
+- SlopCB/Media/Statusbar_Clean.blp: from WeakAuras, under the GPL v2, see
+  SlopCB/Media/WeakAuras-LICENSE.txt.
 
             DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
                     Version 2, December 2004
