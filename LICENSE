@@ -8,9 +8,10 @@ their own licences:
   see SlopCB/Libs/LibSharedMedia-3.0/LICENSE.txt.
 - SlopCB/Media/glowv.tga: from Grid2, under the zlib licence, see
   SlopCB/Media/Grid2-LICENSE.txt.
-- SlopCB/Media/FiraSansCondensed-Medium.ttf and
-  SlopCB/Media/FiraSansCondensed-Regular.ttf: Fira Sans Condensed, under the
-  SIL Open Font License 1.1, see SlopCB/Media/Fira-LICENSE.txt.
+- SlopCB/Media/FiraSansCondensed-Medium.ttf,
+  SlopCB/Media/FiraSansCondensed-Regular.ttf and
+  SlopCB/Media/FiraSans-Regular.ttf: Fira Sans Condensed and Fira Sans, under
+  the SIL Open Font License 1.1, see SlopCB/Media/Fira-LICENSE.txt.
 - SlopCB/Media/Statusbar_Clean.blp: from WeakAuras, under the GPL v2, see
   SlopCB/Media/WeakAuras-LICENSE.txt.
 

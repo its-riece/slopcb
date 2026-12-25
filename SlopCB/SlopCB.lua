@@ -16,6 +16,7 @@ local MEDIA = "Interface\\AddOns\\SlopCB\\Media\\"
 local FONT_LOCALES = LSM.LOCALE_BIT_western + LSM.LOCALE_BIT_ruRU
 LSM:Register("font", "Fira Sans Condensed Medium", MEDIA .. "FiraSansCondensed-Medium.ttf", FONT_LOCALES)
 LSM:Register("font", "Fira Sans Condensed Regular", MEDIA .. "FiraSansCondensed-Regular.ttf", FONT_LOCALES)
+LSM:Register("font", "Fira Sans Regular", MEDIA .. "FiraSans-Regular.ttf", FONT_LOCALES)
 LSM:Register("statusbar", "Clean", MEDIA .. "Statusbar_Clean.blp")
 
 -- A bar's default texts (Texts.lua): the spell name on the left, stopping 30
